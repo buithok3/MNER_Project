@@ -21,7 +21,8 @@ Any such image is replaced with a blank image in the released version of the dat
 The dataset and models are intended solely for advancing natural language processing and multimodal machine learning research. No malicious or harmful profiling of individuals is conducted.
 
 ## 3. Dataset License
-The textual modality of our datasets is derived from three established corpora: VLSP-NER 2016, VLSP-NER 2018, and VLSP-NER 2021
+**The textual modality of our datasets is derived from three established corpora: VLSP-NER 2016, VLSP-NER 2018, and VLSP-NER 2021**
+
 . These original text datasets do not operate under a standard open-source license; instead, they are made publicly available exclusively for research purposes
 . To access these resources, researchers are required to adhere to a strict user agreement provided by the Association for Vietnamese Language and Speech Processing (VLSP) via their official portal (vlsp.org.vn/resources)
 . Our study strictly complies with this user agreement for utilizing the text corpora
