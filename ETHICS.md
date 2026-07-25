@@ -1,13 +1,29 @@
 # Legal and Ethical Documentation
 
 ## 1. Data Collection and Usage
-- **Data Source:** The data used in this project (including texts and images) are collected strictly for academic research and educational purposes in the field of Multimodal Named Entity Recognition (MNER).
-- **Compliance:** We comply with standard web scraping guidelines, respectful crawling frequencies, and applicable terms of service of the data sources.
+**- Data Source:**
+Textual modality — derived from three established Vietnamese NER corpora: VLSP-NER 2016, 2018, and 2021. These consist of articles collected from Vietnamese electronic news websites (e.g., VnExpress, BaoMoi, ZingNews) covering diverse domains such as education, sports, science, and law.
+Visual modality — obtained by retrieving relevant images through the Google Lens API, using nouns, verbs, and adjectives extracted from the original texts. Because these images come from third-party web sources rather than VLSP, their provenance may correspond to external websites, and we do not claim ownership of them.
+All data (text and images) is collected strictly for academic research and educational purposes in the field of Multimodal Named Entity Recognition (MNER).
+**- Compliance:**
+Use of the VLSP corpora strictly adheres to the VLSP data-use agreement.
+We follow standard web-scraping guidelines, respectful crawling frequencies, and the applicable terms of service of the data sources.
+Retrieved images are intended for research purposes only, with no commercial intent and no AI-based content modification.
+Every text–image pair underwent a rigorous human validation process with three annotators, who assessed semantic correlation and replaced irrelevant images with blank images. For each retrieved image, we record available retrieval metadata (e.g., retrieval query and source information) to improve transparency regarding image provenance.
 
 ## 2. Privacy and Anonymity
-- **Personal Information:** We have taken measures to filter out or anonymize Personally Identifiable Information (PII) to protect individual privacy.
-- **Non-Malicious Intent:** The dataset and models are intended solely for advancing natural language processing and multimodal machine learning research. No malicious or harmful profiling is conducted.
+**- Personal Information:**
+Web-retrieved images may contain people, public figures, private places, sensitive content, or copyrighted material. During human validation, annotators were instructed to remove images that were irrelevant, sensitive, offensive, private, or likely to raise privacy or licensing concerns.
+Any such image is replaced with a blank image in the released version of the dataset. This filtering also helps separate reliable visual evidence from images whose use may be legally or ethically problematic, and reduces the risk of including Personally Identifiable Information (PII).
+**- Non-Malicious Intent:**
+The dataset and models are intended solely for advancing natural language processing and multimodal machine learning research. No malicious or harmful profiling of individuals is conducted.
 
 ## 3. Dataset License
-- The datasets curated and utilized within this project are shared under terms consistent with academic research fair use. 
-- If any data owner or stakeholder has concerns regarding data usage, please contact the repository maintainers for prompt resolution.
+The textual modality of our datasets is derived from three established corpora: VLSP-NER 2016, VLSP-NER 2018, and VLSP-NER 2021
+. These original text datasets do not operate under a standard open-source license; instead, they are made publicly available exclusively for research purposes
+. To access these resources, researchers are required to adhere to a strict user agreement provided by the Association for Vietnamese Language and Speech Processing (VLSP) via their official portal (vlsp.org.vn/resources)
+. Our study strictly complies with this user agreement for utilizing the text corpora
+Regarding the visual modality, the associated images were retrieved using Google Lens
+. We explicitly acknowledge the potential copyright risks involved in using images collected from Google's search engine
+. However, we emphasize that these images were collected and utilized strictly for research purposes only, and no AI-based tools were employed for image content modification
+In adherence to the aforementioned constraints and the VLSP agreement, the newly constructed multimodal datasets (MNER 2016, MNER 2018, and MNER 2021), along with the source code for our proposed model, are made publicly available to the research community
