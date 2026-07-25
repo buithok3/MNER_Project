@@ -21,12 +21,9 @@ Any such image is replaced with a blank image in the released version of the dat
 The dataset and models are intended solely for advancing natural language processing and multimodal machine learning research. No malicious or harmful profiling of individuals is conducted.
 
 ## 3. Dataset License
-**The textual modality of our datasets is derived from three established corpora: VLSP-NER 2016, VLSP-NER 2018, and VLSP-NER 2021**
 
-These original text datasets do not operate under a standard open-source license; instead, they are made publicly available exclusively for research purposes
-. To access these resources, researchers are required to adhere to a strict user agreement provided by the Association for Vietnamese Language and Speech Processing (VLSP) via their official portal (vlsp.org.vn/resources)
-. Our study strictly complies with this user agreement for utilizing the text corpora
-Regarding the visual modality, the associated images were retrieved using Google Lens
-. We explicitly acknowledge the potential copyright risks involved in using images collected from Google's search engine
-. However, we emphasize that these images were collected and utilized strictly for research purposes only, and no AI-based tools were employed for image content modification
-In adherence to the aforementioned constraints and the VLSP agreement, the newly constructed multimodal datasets (MNER 2016, MNER 2018, and MNER 2021), along with the source code for our proposed model, are made publicly available to the research community
+The textual modality of our datasets is derived from three established corpora: VLSP-NER 2016, VLSP-NER 2018, and VLSP-NER 2021. These original text datasets do not operate under a standard open-source license; instead, they are made publicly available exclusively for research purposes. To access these resources, researchers are required to adhere to a strict user agreement provided by the Association for Vietnamese Language and Speech Processing (VLSP) via their official portal (vlsp.org.vn/resources). Our study strictly complies with this user agreement for utilizing the text corpora.
+
+Regarding the visual modality, the associated images were retrieved using Google Lens. We explicitly acknowledge the potential copyright risks involved in using images collected from Google's search engine. However, we emphasize that these images were collected and utilized strictly for research purposes only, and no AI-based tools were employed for image content modification. Images with unclear provenance, unavailable licenses, or restricted redistribution rights are replaced with blank images in the released dataset, and we provide a takedown procedure allowing copyright holders or depicted individuals to request removal of any specific image.
+
+In adherence to the aforementioned constraints and the VLSP agreement, the newly constructed multimodal datasets (MNER 2016, MNER 2018, and MNER 2021), along with the source code for our proposed model, are made publicly available to the research community for non-commercial research purposes only.
