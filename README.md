@@ -19,6 +19,9 @@ wget https://download.pytorch.org/models/resnet152-b121ed2d.pth -O modules/resne
 ## Datasets
 vlsp [here](https://vlsp.org.vn/vlsp2021/eval/ner)
 
+## Ethical and Legal Compliance
+This project uses data collected and processed strictly for academic research purposes. Detailed documentation regarding data ethics, privacy protection, and licenses can be found in the [ETHICS.md](ETHICS.md) file.
+
 ### Data Format
 The dataset is structured in a specific format, and you can find sample data in the sample_data folder for reference. Ensure your model or processing pipeline is compatible with this format.
 
