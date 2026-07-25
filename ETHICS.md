@@ -5,6 +5,7 @@
 Textual modality — derived from three established Vietnamese NER corpora: VLSP-NER 2016, 2018, and 2021. These consist of articles collected from Vietnamese electronic news websites (e.g., VnExpress, BaoMoi, ZingNews) covering diverse domains such as education, sports, science, and law.
 Visual modality — obtained by retrieving relevant images through the Google Lens API, using nouns, verbs, and adjectives extracted from the original texts. Because these images come from third-party web sources rather than VLSP, their provenance may correspond to external websites, and we do not claim ownership of them.
 All data (text and images) is collected strictly for academic research and educational purposes in the field of Multimodal Named Entity Recognition (MNER).
+
 **- Compliance:**
 Use of the VLSP corpora strictly adheres to the VLSP data-use agreement.
 We follow standard web-scraping guidelines, respectful crawling frequencies, and the applicable terms of service of the data sources.
@@ -15,6 +16,7 @@ Every text–image pair underwent a rigorous human validation process with three
 **- Personal Information:**
 Web-retrieved images may contain people, public figures, private places, sensitive content, or copyrighted material. During human validation, annotators were instructed to remove images that were irrelevant, sensitive, offensive, private, or likely to raise privacy or licensing concerns.
 Any such image is replaced with a blank image in the released version of the dataset. This filtering also helps separate reliable visual evidence from images whose use may be legally or ethically problematic, and reduces the risk of including Personally Identifiable Information (PII).
+
 **- Non-Malicious Intent:**
 The dataset and models are intended solely for advancing natural language processing and multimodal machine learning research. No malicious or harmful profiling of individuals is conducted.
 
