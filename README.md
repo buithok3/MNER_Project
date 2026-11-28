@@ -17,7 +17,11 @@ Download the pre-trained ResNet-152 via this link (https://download.pytorch.org/
 wget https://download.pytorch.org/models/resnet152-b121ed2d.pth -O modules/resnet/resnet152.pth
 ```
 ## Datasets
+## Dataset
+The Vietnamese MNER datasets (MNER 2016, 2018, 2021) are available on Hugging Face:
 ViMNER_VLSP [here](https://huggingface.co/datasets/jester6136/vlsp_all)
+The textual data is derived from VLSP-NER corpora and is subject to the VLSP data-use agreement.
+Images with unclear licensing are replaced by blank images. For non-commercial research use only.
 VLSP (text only) [here](https://vlsp.org.vn/vlsp2021/eval/ner)
 
 
