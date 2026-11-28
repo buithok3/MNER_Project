@@ -17,8 +17,9 @@ Download the pre-trained ResNet-152 via this link (https://download.pytorch.org/
 wget https://download.pytorch.org/models/resnet152-b121ed2d.pth -O modules/resnet/resnet152.pth
 ```
 ## Datasets
-vlsp [here](https://vlsp.org.vn/vlsp2021/eval/ner)
 ViMNER_VLSP [here](https://huggingface.co/datasets/jester6136/vlsp_all)
+VLSP (text only) [here](https://vlsp.org.vn/vlsp2021/eval/ner)
+
 
 
 ## Ethical and Legal Compliance
